@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.1.14] - 2026-12-09
+
+### Changed
+- Picks up game-common 1.25.0: board zoom with clue bands on every side,
+  board refreshes through the screen.
+- "The Tea-Stained Timeline" (English): the brand name "thermos" is now a plain
+  "flask" of builder's tea. Saved games keep the item.
+
 ## [1.1.13] - 2026-12-09
 
 ### Changed

@@ -10,7 +10,7 @@ return {
     start_items = { "brolly" },
     items = {
         brolly    = "Chrono-Brolly",
-        thermos   = "Thermos of builder's tea",
+        thermos   = "Flask of builder's tea",
         biscuits  = "Tin of digestives",
         pineapple = "Rogue pineapple",
         laptop    = "Shakespeare's laptop",
@@ -43,9 +43,9 @@ return {
             test = { stat = "luck", win = 5, lose = 6 },
         },
         [4] = {
-            text = "The equipment cupboard smells of polish and adventure. Mrs Pemberton-Ticks, who has caught up with the situation, says you may take one comfort item into the past. « Regulations, » she sniffs. « One. Not two. We are not the Americans. »\n\nOn the shelf sit a steaming thermos of builder's tea and a tin of digestive biscuits.",
+            text = "The equipment cupboard smells of polish and adventure. Mrs Pemberton-Ticks, who has caught up with the situation, says you may take one comfort item into the past. « Regulations, » she sniffs. « One. Not two. We are not the Americans. »\n\nOn the shelf sit a steaming flask of builder's tea and a tin of digestive biscuits.",
             choices = {
-                { text = "Take the thermos of tea", to = 7 },
+                { text = "Take the flask of tea", to = 7 },
                 { text = "Take the tin of digestives", to = 8 },
             },
         },
@@ -63,7 +63,7 @@ return {
             },
         },
         [7] = {
-            text = "You tuck the thermos under your arm. It is warm, reassuring and strong enough to stand a spoon in. Builder's tea has fixed more British problems than Parliament.\n\nYou march back to the console room, where the Great Time Console now has a dial marked with eras, each one blinking a worried red.",
+            text = "You tuck the flask under your arm. It is warm, reassuring and strong enough to stand a spoon in. Builder's tea has fixed more British problems than Parliament.\n\nYou march back to the console room, where the Great Time Console now has a dial marked with eras, each one blinking a worried red.",
             gain = "thermos",
             choices = {
                 { text = "Stand before the Time Console", to = 9 },
@@ -588,7 +588,7 @@ return {
             text = "Bern, Switzerland, 1905. In a quiet patent office, a young clerk with wild hair is staring at his chalkboard. Albert Einstein has written E = mc² + VAT, and he cannot think how it got there. « Some sort of tax on the universe? It ruins everything. »\n\nYou notice that the chalk smells faintly of Earl Grey.",
             choices = {
                 { text = "Help him rub out the extra bit", to = 90 },
-                { text = "Share your thermos with him", to = 91, need = "thermos" },
+                { text = "Share your flask with him", to = 91, need = "thermos" },
             },
         },
         [86] = {
